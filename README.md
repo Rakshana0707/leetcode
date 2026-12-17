@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Rakshana0707/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rakshana0707/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Rakshana0707/leetcode/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/Rakshana0707/leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Rakshana0707/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Rakshana0707/leetcode/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Rakshana0707/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Rakshana0707/leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Rakshana0707/leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Rakshana0707/leetcode/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/Rakshana0707/leetcode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Rakshana0707/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Rakshana0707/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Rakshana0707/leetcode/tree/master/0204-count-primes) |
