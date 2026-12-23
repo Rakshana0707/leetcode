@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Rakshana0707/leetcode/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/Rakshana0707/leetcode/tree/master/0190-reverse-bits) |
 ## Hash Table
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Rakshana0707/leetcode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Rakshana0707/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/Rakshana0707/leetcode/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Rakshana0707/leetcode/tree/master/0190-reverse-bits) |
 ## Counting
 |  |
 | ------- |
